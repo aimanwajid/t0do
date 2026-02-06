@@ -1,0 +1,20 @@
+# Qwen Configuration for Backend
+
+This project uses Qwen as the primary AI assistant for development.
+
+## Configuration
+
+model: Qwen2.5-Coder
+capabilities:
+  - code_generation
+  - refactoring
+  - documentation
+  - testing
+  - architecture_design
+
+## Project Context
+- Language: Python
+- Framework: FastAPI
+- Database: SQLModel with PostgreSQL
+- Authentication: JWT (compatible with Better Auth)
+- Purpose: Backend API for task management
